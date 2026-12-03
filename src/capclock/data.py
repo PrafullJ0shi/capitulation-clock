@@ -1,13 +1,13 @@
 """Load copied fills and minute prices from data/ (written by scripts/extract.py)."""
 from __future__ import annotations
-import json
+import json, os
 from pathlib import Path
 import numpy as np
 import pandas as pd
 
 ROOT = Path(__file__).resolve().parents[2]
 DATA = ROOT / "data"
-HERD = Path("/workspace/herd-of-top-traders/data")
+HERD = Path(os.environ.get("CAPCLOCK_HERD_DATA", "/workspace/herd-of-top-traders/data"))
 FILL_COLS = ["ts", "coin", "address", "direction", "realized_pnl", "fee", "price", "size", "is_liquidation"]
 
 

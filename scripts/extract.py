@@ -5,11 +5,11 @@ For each day it writes
   data/fills/<day>.parquet  fills of the followed wallets only (wallet_profiles.json winners)
 Reads in batches so memory stays small on a shared machine.
 """
-import json
+import json, os
 from pathlib import Path
 import numpy as np, pandas as pd, pyarrow as pa, pyarrow.parquet as pq, pyarrow.compute as pc
 
-SRC = Path("/workspace/herd-of-top-traders/data")
+SRC = Path(os.environ.get("CAPCLOCK_HERD_DATA", "/workspace/herd-of-top-traders/data"))
 OUT = Path(__file__).resolve().parents[1] / "data"
 COLS = ["coin", "price", "size", "timestamp", "direction", "realized_pnl", "fee", "address", "is_liquidation", "start_position"]
 NUM = ("price", "size", "realized_pnl", "fee", "start_position")
