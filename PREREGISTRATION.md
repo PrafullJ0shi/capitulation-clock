@@ -44,7 +44,7 @@ For each holdout event, control times are minutes on the same coin, inside the h
 ## Test (frozen)
 
 - Permutation test: draw one control per event at random, take the mean of `s`, repeat 10,000 times (seed 20261204) to get the null distribution. The two-sided p-value is the share of draws at least as far from the null mean as the event mean. The same is done for the move into the event.
-- Main cell: stop-out events, both sides pooled, 4 h horizon, reversal. Every other cell (side, horizon, profit-take) is reported but does not count as a finding on its own. Across the 12 cells in the main table the Holm correction is applied and both raw and adjusted p-values are printed.
+- Main cell: stop-out events, both sides pooled, 4 h horizon, reversal. Every other cell (side, horizon, profit-take) is reported but does not count as a finding on its own. The Holm family is the 18 cells (stop-out and profit-take, each long-side, short-side and pooled, at 1 h, 4 h and 24 h), and the Holm correction is applied and both raw and adjusted p-values are printed.
 - Decision rule: an edge is claimed for a cell only if the Holm-adjusted p-value is below 0.05 and the mean net return after costs is above zero. Otherwise the report says no edge.
 - Intervals: 95% bootstrap intervals of the mean (10,000 resamples) and the event counts are printed next to every number.
 
