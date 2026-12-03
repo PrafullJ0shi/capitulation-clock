@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "capitulation-clock"
+version = "0.1.0"
+description = "Clusters of good Hyperliquid wallets closing losing positions, and what price does next. Read-only research."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.10"
+dependencies = ["numpy", "pandas", "pyarrow"]
+
+[project.optional-dependencies]
+figures = ["matplotlib", "pillow", "playwright"]
+test = ["pytest"]
+
+[tool.setuptools.packages.find]
+where = ["src"]

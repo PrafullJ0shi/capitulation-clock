@@ -1,0 +1,16 @@
+{
+ "locked_utc": "2026-12-03 19:24:18",
+ "params": {
+  "underwater": 0.01,
+  "min_wallets": 3,
+  "min_notional": 100000.0,
+  "window_min": 30,
+  "cooldown_min": 60,
+  "min_fill_notional": 1000.0
+ },
+ "split_utc": "2026-11-03T00:00:00Z",
+ "definition_sha256": "3a6cf82ea82fa034cb37b44659d3c16330ae3cd7b0510beb8dee2ca04d91f1dd",
+ "early_events_sha256": "eefdc3b25c400509b36211a5da1e495060e31f8920478558fa25181206f8a9cd",
+ "early_events": 107,
+ "note": "Computed before any forward return was evaluated. The holdout is evaluated only after this file is committed."
+}
